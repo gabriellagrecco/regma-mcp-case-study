@@ -33,7 +33,7 @@ Tool names are in Portuguese, like the product. Files go from the user's compute
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Claude app or<br>Claude Code"] -->|"1. dynamic client<br>registration"| B["Regma OAuth 2.1<br>server"]
     B -->|"2. Regma login +<br>consent screen (level)"| C["Access token<br>1 h, rotating refresh"]
     C -->|"3. every request"| D["/api/mcp<br>33 tools"]
